@@ -11686,6 +11686,49 @@ const QUESTIONS = {
 "ref": "Ice & Rain Protection Q14 = SHEET Q517b"
 },
 {
+"id": 1328,
+"topic": "Ice & Rain Protection",
+"text": "With Stall Reference Speed Incr displayed, what VREF factor and landing factor apply?",
+"options": [
+"VREF factor 1.55, landing factor 1.22",
+"VREF factor 1.22, landing factor 1.35",
+"VREF factor 1.15, landing factor 1.55",
+"VREF factor 1.22, landing factor 1.55"
+],
+"correct": 3,
+"synoptic": null,
+"explain": "With Stall Reference Speed Incr displayed, a VREF factor of 1.22 and a landing factor of 1.55 apply. They are applied automatically; the crew doesn't enter them.",
+"ref": "Ice & Rain Protection Q15 = SHEET Q517c"
+},
+{
+"id": 1329,
+"topic": "Ice & Rain Protection",
+"text": "When do the VREF factor of 1.22 and landing factor of 1.55 apply?",
+"options": [
+"Only after the L or R Wing Overheat message has posted",
+"Whenever Stall Reference Speed Incr is displayed",
+"Only when the L-R Wing Temperature Low message is displayed",
+"Only when landing in icing conditions"
+],
+"correct": 1,
+"synoptic": "pneu650_wai_low",
+"synStates": [
+{
+"key": "pneu650_wai_low",
+"label": "Below 100°F",
+"fsNote": "The wings are still below 100°F two minutes after selection."
+},
+{
+"key": "pneu650_wing_hot",
+"label": "Above 180°F",
+"fsNote": "The left wing has been above 180°F for more than one minute."
+}
+],
+"synNote": "Select each synoptic page at the top.",
+"explain": "Both the Wing Temperature Low and Wing Overheat checklists call for the increased factors to be applied whenever Stall Reference Speed Incr is displayed. If the message clears (wing anti-ice selected OFF above 1,500 ft with wing temperature low, or the wing cooled below 180°F within one minute), the basic AOA limiting schedule is restored.",
+"ref": "Ice & Rain Protection Q16 = SHEET Q517d"
+},
+{
 "id": 1312,
 "topic": "Ice & Rain Protection",
 "text": "In FMS programming, what must you do if you'll take off with WAI and/or cowl anti-ice ON?",
@@ -11698,7 +11741,7 @@ const QUESTIONS = {
 "correct": 3,
 "synoptic": null,
 "explain": "Remember to make appropriate selection during TAKEOFF INIT or your speeds won’t box",
-"ref": "Ice & Rain Protection Q15 = SHEET Q518"
+"ref": "Ice & Rain Protection Q17 = SHEET Q518"
 },
 {
 "id": 1313,
@@ -11713,7 +11756,7 @@ const QUESTIONS = {
 "correct": 0,
 "synoptic": null,
 "explain": "Nothing: cowl anti-ice uses 5th stage air",
-"ref": "Ice & Rain Protection Q16 = SHEET Q519"
+"ref": "Ice & Rain Protection Q18 = SHEET Q519"
 },
 {
 "id": 1314,
@@ -11728,7 +11771,7 @@ const QUESTIONS = {
 "correct": 3,
 "synoptic": null,
 "explain": "It spring loads open",
-"ref": "Ice & Rain Protection Q17 = SHEET Q520"
+"ref": "Ice & Rain Protection Q19 = SHEET Q520"
 },
 {
 "id": 1315,
@@ -11743,7 +11786,7 @@ const QUESTIONS = {
 "correct": 2,
 "synoptic": null,
 "explain": "Hot air travels through cowl anti-ice supply duct to heat lip skin and exhausts overboard through exhaust vent located at bottom of engine.",
-"ref": "Ice & Rain Protection Q18 = SHEET Q521"
+"ref": "Ice & Rain Protection Q20 = SHEET Q521"
 },
 {
 "id": 1316,
@@ -11758,7 +11801,7 @@ const QUESTIONS = {
 "correct": 0,
 "synoptic": null,
 "explain": "CAI valve solenoid is de-energized and the valve opens regardless of altitude or ice detection.",
-"ref": "Ice & Rain Protection Q19 = SHEET Q522"
+"ref": "Ice & Rain Protection Q21 = SHEET Q522"
 },
 {
 "id": 1317,
@@ -11773,7 +11816,7 @@ const QUESTIONS = {
 "correct": 0,
 "synoptic": null,
 "explain": "Soft rubber tip distorts and provides passive ice shedding",
-"ref": "Ice & Rain Protection Q20 = SHEET Q523"
+"ref": "Ice & Rain Protection Q22 = SHEET Q523"
 },
 {
 "id": 1318,
@@ -11788,7 +11831,7 @@ const QUESTIONS = {
 "correct": 1,
 "synoptic": null,
 "explain": "There’s a surface coating on windshield that deflects water",
-"ref": "Ice & Rain Protection Q21 = SHEET Q524"
+"ref": "Ice & Rain Protection Q23 = SHEET Q524"
 },
 {
 "id": 1319,
@@ -11803,7 +11846,7 @@ const QUESTIONS = {
 "correct": 2,
 "synoptic": null,
 "explain": "Use of mechanical means to remove ice from windshield causes degradation and should be avoided",
-"ref": "Ice & Rain Protection Q22 = SHEET Q525"
+"ref": "Ice & Rain Protection Q24 = SHEET Q525"
 },
 {
 "id": 1320,
@@ -11818,7 +11861,7 @@ const QUESTIONS = {
 "correct": 1,
 "synoptic": null,
 "explain": "Switchlight indicates blue ON and two (2) minutes of thermostatically controlled continuous heating is provided to EVS windshield. Otherwise, operation is automatic if aircraft is airborne and cowl anti-ice is ON (either from manual selection or automatic selection with ice detection). The type of heat applied is dependent on position of landing gear.",
-"ref": "Ice & Rain Protection Q23 = SHEET Q526a"
+"ref": "Ice & Rain Protection Q25 = SHEET Q526a"
 },
 {
 "id": 1321,
@@ -11833,7 +11876,7 @@ const QUESTIONS = {
 "correct": 0,
 "synoptic": null,
 "explain": "Switchlight indicates blue ON and two (2) minutes of thermostatically controlled continuous heating is provided to EVS windshield. Otherwise, operation is automatic if aircraft is airborne and cowl anti-ice is ON (either from manual selection or automatic selection with ice detection). The type of heat applied is dependent on position of landing gear.",
-"ref": "Ice & Rain Protection Q24 = SHEET Q526b"
+"ref": "Ice & Rain Protection Q26 = SHEET Q526b"
 },
 {
 "id": 1322,
@@ -11848,7 +11891,7 @@ const QUESTIONS = {
 "correct": 0,
 "synoptic": null,
 "explain": "The 16 cabin windows are electrically heated with single phase of low power alternating current (AC) when WOW is in flight mode and OFF caption is extinguished. When WOW is in ground mode, the 16 cabin windows are not electrically heated and OFF caption is illuminated unless this feature is overridden by activating WDO HT GND BYP switch controlled through MCDU SSPC menu.",
-"ref": "Ice & Rain Protection Q25 = SHEET Q527a"
+"ref": "Ice & Rain Protection Q27 = SHEET Q527a"
 },
 {
 "id": 1323,
@@ -11863,7 +11906,7 @@ const QUESTIONS = {
 "correct": 3,
 "synoptic": null,
 "explain": "The 16 cabin windows are electrically heated with single phase of low power alternating current (AC) when WOW is in flight mode and OFF caption is extinguished. When WOW is in ground mode, the 16 cabin windows are not electrically heated and OFF caption is illuminated unless this feature is overridden by activating WDO HT GND BYP switch controlled through MCDU SSPC menu.",
-"ref": "Ice & Rain Protection Q26 = SHEET Q527b"
+"ref": "Ice & Rain Protection Q28 = SHEET Q527b"
 },
 {
 "id": 1324,
@@ -11878,7 +11921,7 @@ const QUESTIONS = {
 "correct": 0,
 "synoptic": null,
 "explain": "It automatically reverts to OFF after 10 minutes to prevent overheating which could cause window damage and discoloration. It can be reset through MCDU.",
-"ref": "Ice & Rain Protection Q27 = SHEET Q528"
+"ref": "Ice & Rain Protection Q29 = SHEET Q528"
 },
 {
 "id": 1325,
@@ -11893,7 +11936,7 @@ const QUESTIONS = {
 "correct": 1,
 "synoptic": null,
 "explain": "No; except for ≥ 60 kts or both throttles\n≥ 30°.",
-"ref": "Ice & Rain Protection Q28 = SHEET Q529"
+"ref": "Ice & Rain Protection Q30 = SHEET Q529"
 }
 ],
 "fire": [
